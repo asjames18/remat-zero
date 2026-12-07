@@ -1,0 +1,6 @@
+remat_zero
+*.o
+*.out
+__pycache__/
+*.pyc
+.DS_Store
